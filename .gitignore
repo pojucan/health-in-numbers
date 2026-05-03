@@ -4,11 +4,12 @@
 notes/
 prompts/
 .venv/
-venv/
 env/
 .vscode/
 .idea/
-docs/
+leia-me/
+Anexos/
+tests/
 
 # =========================
 # Python
